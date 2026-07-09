@@ -41,8 +41,19 @@ export default function Hero() {
 
         {/* Centered polaroid photo */}
         <div style={{display:'flex', justifyContent:'center', paddingTop:'60px', paddingBottom:'24px', position:'relative', zIndex:5}}>
-          <div style={{background:'white', padding:'8px 8px 32px 8px', boxShadow:'3px 5px 20px rgba(0,0,0,0.18)', display:'inline-block'}}>
-            <img src={PHOTO} alt="Mayank Yadav" style={{width:'120px', height:'120px', objectFit:'cover', objectPosition:'top', display:'block', borderRadius:'4px'}} />
+          <div style={{background:'white', padding:'6px 6px 30px 6px', boxShadow:'3px 5px 20px rgba(0,0,0,0.18)', display:'inline-block'}}>
+            <img 
+              src={PHOTO} 
+              alt="Mayank Yadav" 
+              style={{
+                width:'220px', 
+                height:'260px', 
+                objectFit:'cover', 
+                objectPosition:'center top',
+                display:'block',
+                imageRendering:'auto',
+              }} 
+            />
           </div>
         </div>
 
