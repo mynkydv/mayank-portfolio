@@ -7,8 +7,18 @@ export default function About() {
       <div style={{maxWidth:'900px', margin:'0 auto', padding:'0 32px'}}>
         <div style={{display:'grid', gridTemplateColumns:'1fr 1fr', gap:'48px', alignItems:'start'}}>
           <div>
-            <div style={{background:'white', padding:'10px 10px 44px 10px', boxShadow:'3px 5px 20px rgba(0,0,0,0.18)', display:'inline-block'}}>
-              <img src={PHOTO} alt="Mayank Yadav" style={{width:'180px', height:'220px', objectFit:'cover', display:'block'}} />
+            <div style={{background:'white', padding:'6px 6px 8px 6px', boxShadow:'3px 5px 20px rgba(0,0,0,0.18)', display:'inline-block'}}>
+              <img 
+                src={PHOTO} 
+                alt="Mayank Yadav" 
+                style={{
+                  width:'220px', 
+                  height:'260px', 
+                  objectFit:'cover', 
+                  objectPosition:'center top',
+                  display:'block',
+                }} 
+              />
             </div>
           </div>
           <div>
