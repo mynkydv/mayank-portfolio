@@ -19,7 +19,7 @@ export default async function handler(req, res) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': `Bearer rsk_01KX39XH945PPSAZHNMBW2YAKG`,
+        'Authorization': `Bearer ${process.env.MESHAPI_KEY}`,
       },
       body: JSON.stringify({
         model: 'anthropic/claude-sonnet-4.6',
