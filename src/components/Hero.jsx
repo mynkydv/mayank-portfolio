@@ -1,4 +1,4 @@
-const PHOTO = "https://mayank-yadav21.lovable.app/__l5e/assets-v1/4055a6b8-d406-429b-8076-03221cb5f759/mayank.jpg"
+const PHOTO = "/photo.jpg"
 const PLAYFAIR = "'Playfair Display', Georgia, serif"
 
 export default function Hero() {
